@@ -100,3 +100,4 @@ Jalankan Server: Ketik npm start di terminal Anda. API kini berjalan secara loka
 Link Deploy (Vercel)
 API ini telah di-deploy ke Vercel dan dapat diakses publik melalui:
 https://vercel.com/vandatamvans-projects/responsi-prak-ppb-api-laundry-sepatu 
+https://responsi-prak-ppb-api-laundry-sepat.vercel.app/
